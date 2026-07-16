@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Anushka Mishra | 🎓Final-year B.Tech CSE   <br><br>Passionate about building intelligent AI applications and exploring the future of smart automation.<br><br>🧠 Exploring LLMs, AI agents, and real-world AI solutions through hands-on projects.<br>⚡ Currently learning, building, and experimenting with modern AI technologies, orchestration frameworks, and scalable AI workflows<br> 
+Hi, I’m Anushka Mishra | 🎓B.Tech CSE Graduated  <br><br>Passionate about building intelligent AI applications and exploring the future of smart automation.<br><br>🧠 Exploring LLMs, AI agents, and real-world AI solutions through hands-on projects.<br>⚡ Currently learning, building, and experimenting with modern AI technologies, orchestration frameworks, and scalable AI workflows<br> 
 
 ---
 
